@@ -7,3 +7,4 @@ OPTIONAL:
 3. To run from saved calibration config camera.json run :
 Stereo_Vision_From_Config.py
 or Stereo_Vision_From_Config_with_GPU.py for Apple Metal acceleration
+
